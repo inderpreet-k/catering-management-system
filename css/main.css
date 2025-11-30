@@ -1,0 +1,365 @@
+/* Dashboard Container */
+.dashboard-container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Dashboard Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.action-buttons {
+    margin: 15px 0;
+}
+
+.action-buttons a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* Table */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th {
+    background: #222;
+    color: white;
+    padding: 12px;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Status Badges */
+.badge {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+}
+
+.badge.pending { background: orange; }
+.badge.completed { background: green; }
+.badge.approved { background: green; }
+.badge.cancelled { background: red; }
+
+/* Action Buttons */
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.btn-view { background: #0072ff; }
+
+.btn-edit {
+    background: #ffaa00;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-complete {
+    background: #008000;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-cancel { background: #cc0000; }
+.btn-cancel:hover { background: red; }
+
+/* Empty message */
+.empty-msg {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #666;
+    font-style: italic;
+}
+
+.logo {
+    width: 120px;     /* controls logo width */
+    height: auto;     /* keep proportions */
+    object-fit: contain;
+    display: block;
+    margin-right: 20px;
+}
+
+.site-header {
+    background: #7a1f1f;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    justify-content: space-between;
+}
+
+.site-header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+.logo-box {
+    background: white;
+    padding: 8px 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 55px;
+    width: auto;
+    display: block;
+}
+
+/* HEADER */
+.site-header {
+    background: #8B1E22;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;   /* ensures logo stays visible */
+    gap: 25px;                     /* spacing between logo and text */
+}
+
+.site-header .logo {
+    height: 120px;     /* bigger */
+    width: auto;       /* keep proportions */
+    object-fit: contain;
+    display: block;
+    filter: brightness(1.2);   /* extra visibility for dark background */
+}
+.brand-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-left: 20px;
+    flex-grow: 1;
+}
+
+
+.site-header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* BODY LAYOUT */
+main {
+    padding: 25px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #8B1E22;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: #5e1115;
+}
+
+/* FOOTER */
+.site-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background: #8B1E22;
+    color: white;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+.btn-approve {
+    background: #28a745;
+    color: white !important;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+.btn-approve:hover { background: #218838; }
+
+.btn-reject {
+    background: #dc3545;
+    color: white !important;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+}
+.btn-reject:hover { background: #c82333; }
+
+.btn-view {
+    background: #007bff;
+    color: white !important;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 5px;
+}
+.btn-view:hover { background: #0069d9; }
+
+.pending-box {
+    background: #fff5cc;
+    padding: 10px 15px;
+    width: 180px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.pending-count {
+    background: #ffb400;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #ffcc66;
+    padding: 6px 14px;
+    border-radius: 5px;
+    color: #8a4b00;
+}
+
+.status.confirmed {
+    background: #4caf50;
+    padding: 6px 14px;
+    border-radius: 5px;
+    color: white;
+}
+
+.status.cancelled {
+    background: #e53935;
+    padding: 6px 14px;
+    border-radius: 5px;
+    color: white;
+}
+
+.btn-blue {
+    background: #1a73e8;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-green {
+    background: #43a047;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-red {
+    background: #e53935;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* ──────────────────────────────── */
+/*  FIX: TABLE ALIGNMENT + SPACING */
+/* ──────────────────────────────── */
+
+.table th,
+.table td {
+    padding: 12px 15px !important;
+    vertical-align: middle !important;
+}
+
+/* Force nice clean layout */
+.table td:nth-child(1) { width: 150px; }
+.table td:nth-child(2) { width: 120px; }
+.table td:nth-child(3) { width: 100px; }
+.table td:nth-child(4) { width: 170px; }
+.table td:nth-child(5) { width: 80px; }
+.table td:nth-child(6) { width: 120px; }
+.table td:nth-child(7) { width: 150px; }
+.table td:nth-child(8) { width: 260px; }
+
+/* ──────────────────────────────── */
+/*  FIX: PAYMENT BADGE STYLING     */
+/* ──────────────────────────────── */
+
+.payment-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+}
+
+.payment-badge.unpaid {
+    background: #ffb400;
+    color: #644200;
+}
+
+.payment-badge.paid {
+    background: #4caf50;
+    color: white;
+}
+
+/* ──────────────────────────────── */
+/*  FIX: BUTTON SPACING            */
+/* ──────────────────────────────── */
+
+.btn-blue,
+.btn-green,
+.btn-red {
+    margin: 4px 4px;
+    display: inline-block;
+}
+
+/* Ensure buttons never overlap */
+.actions-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
